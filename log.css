@@ -1,0 +1,81 @@
+body{
+    background-image: url('image 10.jpg');
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    
+}
+.form1{
+    background-color: palevioletred;
+    border-radius: 7px;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 1px;
+    width: 30%;
+    height: 95%;
+    margin-left: 400px;
+}
+.para{
+    margin-top: 10px;
+    text-align: center;
+}
+.log1{
+    border-radius: 9px;
+    text-align: center;
+}
+.log1 input{
+    border-radius: 8px;
+    border: 1px groove gray;
+    padding: 10px;
+    width: 80%;
+}
+.log1 label{
+    display: block;
+    margin-bottom: 15px;
+    padding: 5px;
+}
+.log2{
+    margin-bottom: 15px;
+    margin-left: 35%;  
+}
+.remember{
+    margin-left: 10%;
+}
+.head{
+    text-align: center;
+    color: rgb(9, 116, 116);
+}
+.robot{
+    background-color: rgb(9, 116, 116);
+    color: white;
+    border-radius: 9px;
+    padding: 10px;
+    width: 70%;
+    text-align: center;
+    margin-left: 60px;
+}
+.login{
+    
+    color: white;
+    border-radius: 9px;
+    padding: 15px;
+    width: 60%;
+    text-align: center;
+    margin-left: 70px;
+}
+.login input[type=submit]{
+    background-color: blue;
+    width: 80%;
+    height: 8%;
+    border-radius: 7px;
+}
+.log3{
+    text-align: center;
+    margin-top: 20px;
+}
+.link1{
+    text-decoration: none;
+}

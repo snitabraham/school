@@ -1,0 +1,97 @@
+body{
+    background-color: crimson;
+    margin: 0;
+    padding: 0;
+    transition: transform 0.3s ease;
+    font-family: 'poppins', sans-serif;
+}
+body:hover{
+    background:linear-gradient(180deg ,rgb(52, 13, 88),rgba(21, 106, 128, 0.719),);
+}
+.pro1{
+    text-align: center;
+    color: white;
+    padding: 70px 20px;
+    background: linear-gradient(135deg,rgb(19, 91, 185),skyblue);
+}
+.pro1 h1{
+    margin-bottom: 10px;
+    font-size: 2.5rem;
+}
+.pro1 p{
+    font-size: 20px;
+}
+.pro2 a{
+    text-decoration: none;
+    padding: 10px;
+    color: blue;
+
+}
+.pro2{
+    background-color: white;
+    text-align: center;
+    padding: 15px 0px;
+    font-weight: 600;
+}
+.pro2 a:hover{
+    color: aqua;
+}
+*{
+    box-sizing:border-box;
+    margin: 0;
+    padding: 0;
+}
+.pro3{
+    background-color: rgb(200, 219, 240);
+    text-align: center;
+    color: blue;
+    padding: 40px;
+}
+.pro3 p{
+    padding-top: 10px;
+    color: rgb(34, 33, 33);
+}
+
+.pro9{
+    background-color: bisque;
+   
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    padding: 0px 20px;
+    margin: 40px auto;
+    margin: 0;
+}
+.pro4{
+    background-color: white;
+    border-radius: 10px;
+    margin :15px;
+    width: 260px;
+    padding: 25px;
+    transition: transform 0.3s ease;
+}
+.pro4 h3{
+    margin-bottom: 10px;
+    font-size: 23px;
+    color: blue;
+    text-align: center; 
+}
+.pro4 p{
+    margin-bottom: 10px;
+    text-align: center;
+}
+.pro4:hover{
+    transform:scale(1.05);
+}
+.pro10{
+    background-color: blue;
+    padding: 20px;
+    font-size: large;
+    color: white;
+    text-align: center;
+}
+
+
+
+

@@ -1,0 +1,131 @@
+<html>
+    <head>
+        <style>
+           body{
+            background-color: lightcoral;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'popins',sans-serif;
+            height: 100vh;
+           }
+           .atlas{
+            background-color: purple;
+            background-color: rgba(255,255,255,0.15);
+            padding: 40px;
+            width: 100%;
+            color: white;
+            max-width: 550px;
+           }
+           .atlas h1{
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 10px;
+           }
+           .atlas p{
+            text-align: center;
+            font-size: 16;
+           }
+           .formgroup{
+            margin-bottom: 20px;
+            position: relative;
+           }
+           .formgroup label{
+            display: block;
+            margin-bottom: 6px;
+           }
+           .formgroup input, .formgroup select {
+            width: 100%;
+            border-radius: 9px;
+            padding: 12px 15px;
+            background-color: rgba(255,255,255,0.1);
+            outline: none;
+            border: none;
+           }
+           .formgroup i{
+            position: absolute;
+            right: 15px;
+            bottom: 10px;
+           }
+            ::placeholder{
+                color: white;
+            }
+            #option{
+                color: white;
+            }
+        </style>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+    <body>
+        <div class="atlas">
+        <h1><b>Contact Admissions</b></h1>
+        <p>Have a question about our courses, campus life, or admisssions?
+        Let us know!</p>
+        
+        <form>
+            <div class="formgroup">
+            <label for="fullname">Full Name</label>
+            <input type="text" placeholder="Your name" id="fullname">
+            <i class="fas fa-user"></i>
+            </div>
+
+            <div class="formgroup">
+            <label for="email">Email Address</label>
+            <input type="email" placeholder="your@email.com" id="email">
+            <i class="fas fa-envelope"></i>
+            </div>
+
+            <div class="formgroup">
+            <label for="phone">Phone Number</label>
+            <input type="tel"  placeholder="e.g. +1 234 567 890">
+            <i class="fas fa-phone"></i>
+            </div>
+
+           <div class="formgroup">
+            <label for="intrestedcourse">Intrested course</label>
+             <select id="intrestedcourse" required>
+                <option value="" id="option">-select Course-</option>
+                <option>business studies</option>
+                <option>computer science</option>
+                <option>languages</option>
+                <option>computer applications</option>
+            </select>
+           </div>
+
+           <div class="formgroup">
+            <label for="inquiry type">Inquiry Type</label>
+            <select required>
+                <option value="">-select Type-</option>
+                <option>Admissions</option>
+                <option>General Information</option>
+                <option>Fees & scholarship</option>
+                <option>Accomodations</option>
+            </select>
+        </div>
+
+            <div class="formgroup">
+            <label for="your messsage">Your messsage</label>
+            <textarea cols="70" rows="5" placeholder="Type your message here..." ></textarea>
+            </div>
+            
+            <div class="formgroup">
+            <label for="preferedcontact">prefered contact</label>
+
+            <label for="radio">Email</label>
+            <input type="radio" id="radio"> 
+            <label for="radio">Phone</label>
+            <input type="radio" id="radio">
+            </div>
+
+            <div class="formgroup">
+            <i class="fas fa-plane" id="plane"></i>
+            <label for="submit"></label>
+            <input type="submit" value="Send Message" id="submit">
+            
+            </div>
+        </form>
+    </div>
+    </body>
+</html>

@@ -1,0 +1,35 @@
+body{
+    margin: 0;
+}
+.hos1{
+    text-align: center;
+    color: white;
+    background-color: rgb(38, 95, 216);
+    padding: 15px;
+    font-size: 20px;
+}
+.hos2{
+    text-align: center;
+    background-color: rgb(197, 197, 245);
+    padding: 80px;
+}
+.hos2 h2{
+    color: rgb(1, 1, 148);
+}
+.hos2 p{
+    color: rgb(87, 76, 76);
+}
+.hos3 a{
+    text-decoration: none;
+    padding: 10px;
+    background-color: rgb(38, 95, 216);
+    border-radius: 7px;
+    color: white;
+}
+.hos4{
+    background-color: rgb(38, 95, 216);
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    color: white;
+}

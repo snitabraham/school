@@ -1,0 +1,55 @@
+        body{
+            background-color: teal;
+            margin: 0;
+            padding: 0;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .form{
+            margin-top: 20px;
+            border-radius: 9px;
+            margin-left: 30%;
+            background-color: hotpink;
+            height: 90%;
+            width: 35%;   
+        }
+        .form1{
+            margin-bottom: 20px;
+            position: relative;
+            margin-left: 60px;
+        }
+        .div1{
+            color: black;
+            text-align: center;
+            width: 100%;
+            max-width: 550px;
+        }
+        .div1 h2{
+            margin: 10px;
+        }
+        .form1 label{
+            margin-left: 10px;
+            display: block;
+            margin-bottom: 10px;
+        }
+        .form1 input{
+            border: 1px solid rgb(170, 165, 165);
+            border-radius: 7px;
+            width: 50%;
+            height: 5%;
+        }
+        .register{
+            color: white;
+            border-radius: 9px;
+            padding: 15px;
+            width: 60%;
+            text-align: center;
+            margin-left: 70px;
+    }
+    .register input[type=submit]{
+            background-color: teal;
+            width: 80%;
+            height: 8%;
+            border-radius: 7px;
+    }

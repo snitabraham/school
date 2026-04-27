@@ -1,0 +1,197 @@
+<html>
+    <head>
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            header{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background-image: url('image 13.jpg') ;
+                background-size: cover;
+                background-repeat: no-repeat;
+                height: 50vh;
+            }
+            header h1{
+                color: white;
+                text-shadow: 2px 2px 60px rgba(0 0 0 0.6);
+                margin-bottom: 20px;
+            }
+            header p{
+                   color: white;
+                   text-shadow: 2px 2px 60px rgba(0 0 0 0.6);
+            }
+            nav{
+                align-items: center;
+                padding:15px;
+                background-color: rgb(23, 121, 235);
+            }
+            .navbar a{
+                color: white;
+                text-decoration: none;
+                margin-left: 180px; 
+                transition: translate(color,0.3s);
+            }
+            .navbar a:hover{
+                color: orange;
+            }
+            section{
+                padding: 20px;
+                max-width: 1100px;
+                margin: auto;
+            }
+            h2{
+                text-align: center;
+                color: rgb(10, 183, 226);
+                
+            }
+            .destination-box{
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 20px;
+            }
+            .destination1{
+                background-color: white;
+                border-radius: 9px;
+                padding: 30px;
+                overflow: hidden;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+                transition: transform 0.3s;
+            }
+            .destination1:hover{
+                transform: translatey(-5px)
+            }
+            .destination1 img{
+                object-fit: cover;
+                border-radius: 8px;
+                width: 100%;
+                height: 200px;
+            }
+            .price{
+                font-weight: 700;
+            }
+            h3{
+                color: rgba(20, 113, 167, 0.719);
+            }
+             /* Footer */
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div>
+                <h1>Wanderlust Travel</h1>
+                <p>Explore the world, one destination at a time</p>
+            </div>
+        </header>
+
+        <nav>
+            <div class="navbar">
+                <a href="#beaches">Beaches</a>
+                <a href="#mountains">Mountains</a>
+                <a href="#cities">Cities</a>
+                <a href="#adventures">Adventures</a>
+            </div>
+        </nav>
+
+        <section id="beaches">
+            <h2>Beaches</h2>
+            <div class="destination-box">
+                <div class="destination1">
+                    <img src="image 36.jpeg">
+                    <div class="destination-info">
+                        <h3>Malvides</h3>
+                        <p>White sandy beaches with crystal clear waters</p>
+                        <p class="price">From $2500</p>
+                    </div>
+                </div>
+                <div class="destination1">
+                    <img src="image 35.jpg">
+                    <div class="destination-info">
+                        <h3>Bali</h3>
+                        <p>Tropical paradise with vibrant culture</p>
+                        <p class="price">From $1800</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+         <section id="mountains">
+            <h2>Mountains</h2>
+            <div class="destination-box">
+                <div class="destination1">
+                    <img src="image 36.jpg">
+                    <div class="destination-info">
+                        <h3>Swiss Alps</h3>
+                        <p>Snow-capped mountains and scenic hikes.</p>
+                        <p class="price">From $2000</p>
+                    </div>
+                </div>
+                <div class="destination1">
+                    <img src="image 37.avif">
+                    <div class="destination-info">
+                        <h3>Rocky Mountains</h3>
+                        <p>Majestic peaks and breathtaking landscapes.</p>
+                        <p class="price">From $1500</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+         <section id="cities">
+            <h2>Cities</h2>
+            <div class="destination-box">
+                <div class="destination1">
+                    <img src="image 38.avif">
+                    <div class="destination-info">
+                        <h3>Paris</h3>
+                        <p>The city of love, art, and fashion.</p>
+                        <p class="price">From $1200</p>
+                    </div>
+                </div>
+                <div class="destination1">
+                    <img src="image 39.jpg">
+                    <div class="destination-info">
+                        <h3>Tokyo</h3>
+                        <p>Modern city with rich traditions.</p>
+                        <p class="price">From $1500</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+         <section id="adventures">
+            <h2>Adventures</h2>
+            <div class="destination-box">
+                <div class="destination1">
+                    <img src="image 41.jpg">
+                    <div class="destination-info">
+                        <h3>African Safari</h3>
+                        <p>Experience wildlife in natural habitats.</p>
+                        <p class="price">From $2200</p>
+                    </div>
+                </div>
+                <div class="destination1">
+                    <img src="image 42.jpg">
+                    <div class="destination-info">
+                        <h3>Skydiving</h3>
+                        <p>Feel the thrill and adrenaline rush.</p>
+                        <p class="price">From $800</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+      <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Wanderlust Travel Agency | Designed with ❤️ by ikram.</p>
+  </footer>
+    </body>
+</html>

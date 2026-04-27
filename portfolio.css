@@ -1,0 +1,221 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    border-radius: 12px;
+}
+.back {
+    background-image:url('image 13.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    padding: 10px;
+}
+.pic{
+  background-image: url('image 15.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  object-fit: cover;
+  border-radius: 100px;
+}
+.div1 ul {
+  list-style-type: none;
+  display: flex;
+  right: 0;
+  gap: 1rem; /* Spacing between menu items */
+  margin: 0;
+  padding: 0;
+}
+.div1 li{
+    padding: 30px;
+    margin-left: 150px;
+}
+.div1 li a {
+  text-decoration: none; 
+  color: #ff69b4;
+  letter-spacing: 1.5px; /* Adds spacing inside each word */
+}
+.div1 li:hover {
+  background-color:crimson;
+  border-radius: 9px;
+}
+.div2 {
+  display: flex;
+  gap: 2rem; /* space between text and image */
+  color: white;
+  border-radius: 12px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.introduction h1 {
+  font-size: 2rem;
+  line-height: 1.4;
+}
+
+.pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-image: url('image 14.jpg'); 
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 0 10px rgb(105, 255, 230);
+}
+
+#about {
+  text-align: center;
+  margin: 2rem auto;
+}
+#about h1 {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #c45810;
+  color: white;
+  border-radius: 9px;
+  box-shadow: 0 4px 8px black;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.par {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+#skills {
+  text-align: center;
+  padding: 2rem;
+}
+.colo{
+    background-color: #19dfb4;
+     border-radius: 9px;
+     margin: 10px;
+}
+.cole{
+    background-color: #c45810;
+    border-radius: 9px;
+    margin: 10px;
+}
+#skills h1 {
+  background-color: #19dfb4;
+  border-radius: 9px;
+  padding: 0.75rem 1.5rem;
+  box-shadow: 0 4px 12px black;
+  width: 20%;
+    margin-left: 500px;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 2px;
+}
+
+#skills ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+#skills li {
+  background-color: hotpink;
+  color: white;
+  padding: 1rem;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(8, 189, 189, 0.3);
+  transition: transform 0.3s ease;
+}
+
+#skills li:hover {
+  transform: scale(1.1);
+}
+#contacts {
+  background-color: #494747;
+  color: #f0f0f0;
+  padding: 2rem;
+  border-radius: 9px;
+  border-bottom: 1px solid #444; 
+  max-width: 600px;
+  margin: auto;
+  margin-top: 10px;
+   box-shadow: 0 4px 8px rgba(8, 189, 189, 0.3);
+}
+
+#contacts h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+}
+
+.form1 input,
+.form1 textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: none;
+  background-color: #494747;
+  border-right: none;
+  border-left: none;
+  border-top: none;
+  border-bottom: 1px solid gray;
+  font-size: 1rem;
+  
+}
+
+.form1 input::placeholder,
+.form1 textarea::placeholder {
+  color: white;
+}
+
+.form1 button {
+  background-color: #094872;
+  color: white;
+  margin-left: 150px;
+  padding: 10px;
+  width: 50%;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.form1 button:hover{
+  box-shadow: 0 0 25px cyan, 0 0 50px cyan, 0 0 100px cyan, 0 0 200px cyan;
+}
+#contact {
+ background-image: linear-gradient(to bottom left,skyblue,red,orange);
+  padding: 2rem;
+  border-radius: 8px;
+  margin: 10px;
+  margin-top: 10px;
+}
+#contact h2{
+    margin-left: 20px;
+    color: #10afc4;
+}
+.contact-info {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-info li {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+.contact-info a {
+  color: #007acc;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}

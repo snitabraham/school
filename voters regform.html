@@ -1,0 +1,125 @@
+<html>
+    <head>
+        <style>
+            body{
+                background-color: rgb(21, 208, 255);
+                margin-top: 100px;
+                display: flex;
+                padding: 0;
+                font-family: 'popins', sans-serif;
+                align-items: center;
+                justify-content: center;
+                height: 100vh;
+            }
+            .form1{
+               background-color: white; 
+               padding: 50px;
+               margin: 0;
+               border: none;
+               border-radius: 9px;
+               height: 100vh;
+               align-items: center;
+               max-width: 500px;
+            }
+            .form2 input{
+                width: 100%;
+                margin-bottom: 20px;
+                border-radius: 8px;
+                border: 1px solid grey;
+                height: 5%;
+                margin-top: 10px;
+                padding: 12px 15px;
+            }
+            .form2 label{
+                margin-bottom: 60px;
+                color: rgb(104, 104, 104);
+            }
+            .form2 h2{
+                text-align: center;
+            }
+            .form3{
+                color: rgb(104, 104, 104);
+                margin-bottom: 10px;
+            }
+            .form2 input[type=submit]{
+                background-color: rgb(27, 75, 231);
+                color: white;
+            }
+            .form2 p{
+                text-align: center;
+            }
+            .footer {
+            text-align: center;
+            font-size: 13px;
+            color: #777;
+            margin-top: 10px;
+        }
+        </style>
+    </head>
+    <body>
+        <div class="form1">
+
+            <form>
+                <div class="form2">
+                <h2>Voter Registration Form</h2>
+                </div>
+
+                <div class="form2">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname">
+                </div>
+
+                <div class="form2">
+                    <label for="date">Date of Birth</label>
+                    <input type="date" id="date">
+                </div>
+
+                <div class="form3">
+                    <label for="gender">Gender</label><br>
+                    <input type="radio" id="gender">Male
+                    <input type="radio" id="gender">Female
+                    <input type="radio" id="gender">Other
+                </div><br>
+
+                <div class="form2">
+                    <label for="id">National ID Number</label>
+                    <input type="number" id="id">
+                </div>
+
+                <div class="form2">
+                    <label for="address">Residental Address</label>
+                    <textarea cols="70" rows="5" id="address"></textarea>
+                </div>
+
+                <div class="form2">
+                    <label for="state">State/Province</label>
+                    <input type="text" id="state">
+                </div>
+
+                <div class="form2">
+                    <label for="email">Email Address(optional)</label>
+                    <input type="email" id="email">
+                </div>
+                
+                <div class="form2">
+                    <label for="tel">Phone Number(optional)</label>
+                    <input type="tel" id="tel">
+                </div>
+
+                <div class="form3">
+                    <label for="check"></label>
+                    <input type="checkbox">I confirm that the information provided is accurate.
+                </div>
+                
+                <div class="form2">
+                    <label for="submit"></label>
+                    <input type="submit" value="Register">
+                    
+                </div>
+                <div class="footer">
+            Your Information is kept private and secure
+            </div>
+         </form>
+        </div>
+    </body>
+</html>

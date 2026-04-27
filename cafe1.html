@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ikram's Creative Café</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ffe4e1, #e0ffff);
+      transition: background 1s ease;
+    }
+
+    header {
+      background-color: #ff69b4;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    nav {
+      background-color: #333;
+      color: white;
+      display: flex;
+      justify-content: space-around;
+      padding: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 0.5rem;
+      transition: background 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #ff69b4;
+      border-radius: 5px;
+    }
+
+    .sidebar {
+      width: 200px;
+      background-color: #f0f8ff;
+      padding: 1rem;
+      float: left;
+      height: 100vh;
+    }
+
+    .content {
+      margin-left: 220px;
+      padding: 1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+
+    th, td {
+      padding: 0.5rem;
+      text-align: left;
+    }
+
+    form {
+      margin-top: 2rem;
+      background-color: #fff0f5;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    input, select, textarea {
+      display: block;
+      margin: 0.5rem 0;
+      padding: 0.5rem;
+      width: 100%;
+    }
+
+    img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 10px;
+      transition: transform 0.5s ease;
+    }
+
+    img:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .menu {
+      margin-top: 2rem;
+      background-color: #fafad2;
+      padding: 1rem;
+      border-radius: 10px;
+    }
+
+    .menu ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .menu li {
+      padding: 0.5rem;
+      border-bottom: 1px solid #ccc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #ff69b4;
+      color: white;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Ikram's Creative Café ☕</h1>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Gallery</a>
+    <a href="#">Menu</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="sidebar">
+    <h3>Sidebar</h3>
+    <p>Quick links, tips, or fun facts go here!</p>
+  </div>
+
+  <div class="content">
+    <h2>📸 Featured Picture</h2>
+    <img src="https://via.placeholder.com/300x200.png?text=Your+Image+Here" alt="Sample Image" />
+
+    <h2>📋 Our Weekly Specials</h2>
+    <table>
+      <tr><th>Item</th><th>Price</th></tr>
+      <tr><td>Pink Latte</td><td>$4.50</td></tr>
+      <tr><td>Mint Mocha</td><td>$5.00</td></tr>
+      <tr><td>Rainbow Donut</td><td>$3.75</td></tr>
+    </table>
+
+    <h2>📝 Reservation Form</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" />
+
+      <label for="date">Date:</label>
+      <input type="date" id="date" />
+
+      <label for="message">Message:</label>
+      <textarea id="message"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div class="menu">
+      <h2>🍽️ Menu</h2>
+      <ul>
+        <li>Hot Pink Pancakes</li>
+        <li>Green Tea Smoothie</li>
+        <li>Bubblegum Brownies</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>Made with 💖 by Ikram</p>
+  </footer>
+</body>
+</html>

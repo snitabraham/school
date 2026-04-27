@@ -1,0 +1,101 @@
+<html>
+    <head>
+        <style>
+            form{
+           background-color: white;
+           border: none;
+           border-radius: 9px;
+           align-items: center; 
+           padding: 15px;   
+           width: 34%;
+           height: 85%;
+           margin: auto;
+           display: block;
+           
+            }
+            body{
+                background-color: rgb(241, 237, 231);
+                margin-top: 50px;
+            }
+            h1{
+                color:rgb(30, 83, 230);
+                text-align: center;
+            }
+            h4{
+                color: rgb(114, 103, 103);
+                text-align: center;
+            }
+            input[type=text],input[type=email],input[type=password],select{
+                padding: 10px;
+                border-radius: 7px;
+                border: 1px groove grey;
+                margin: auto;
+                display: block;
+                width: 100%;
+            }
+            input[type=radio]{
+                margin-left: 60px;
+            }
+            #sign{
+                background-color: green;
+                text-decoration: none;
+                border-radius: 7px;
+                border: none;
+                margin: auto;
+                display: block;
+                align-items: center;
+                padding: 10px;
+                text-align: center;
+                width: 100%;
+                color: white;
+            }
+        </style>
+    </head>
+    <body>
+        <form autocomplete="off">
+            <h1>Create a new account</h1>
+            <h4>It's quick and easy.</h4>
+            <input type="text" placeholder="First name" required><br>
+            <input type="text" placeholder="Surname" required><br>
+            <input type="email" placeholder="Email address" required><br>
+            <input type="password" placeholder="New password" required><br>
+            <p>Birthday</p>
+            <select required>
+                <option value="">Day</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6</option>
+                <option>7</option>
+                <option>8</option>
+            </select><br>
+            <select required>
+                <option value="">Month</option>
+                <option>January</option>
+                <option>February</option>
+                <option>March</option>
+                <option>April</option>
+                <option>May</option>
+                <option>June</option>
+                <option>July</option>
+            </select><br>
+            <select required>
+                <option value="">Year</option>
+                <option>1999</option>
+                <option>2000</option>
+                <option>2001</option>
+                <option>2002</option>
+                <option>2003</option>
+                <option>2004</option>
+                <option>2005</option>
+                <option>2006</option>
+            </select><br>
+            <p>Gender</p>
+            
+            <input type="radio">Female<input type="radio" required>Male<input type="radio">Custom<br><br>
+            <input type="submit" required value="Sign Up" id="sign">
+        </form>
+    </body>
+</html>

@@ -1,0 +1,81 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url(johannes-plenio-DKix6Un55mw-unsplash.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.div1 h1{
+    top: 0;
+    margin: 0;
+    color: white;
+}
+.nav1 li{
+    float: left;
+    padding: 20px;
+
+}
+.nav1 ul{
+    overflow: hidden;
+    top: 0;
+    list-style-type: none;
+    position: fixed;
+    right: 0;
+}
+.nav1 a{
+    text-decoration: none;
+    color: white;
+}
+li:hover{
+    background-color:maroon;
+}
+.div2 h1{
+    color: white;
+    text-align: center;
+    font-size: 70px;
+    margin-top: 0;
+}
+.div2 h3{
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    margin-top: 180px;
+    margin-bottom: 0;
+}
+.div3 h3{
+    color: white;
+    text-align: center;
+    margin-top: 0;
+}
+.div4 a{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+.div4{
+    width: 20%;
+    height: 30px;
+    margin-right: 250px;
+    margin-left: 450px;
+    display: inline;
+
+}
+.div5{
+    background-color: orangered;
+    border-radius: 7px;
+    display: inline-block;
+    padding: 10px;
+    margin-left: 15%;
+    margin: 0;
+    margin-top: 10px;
+}
+.div6{
+    padding: 10px;
+    display: inline-block;
+    border-radius: 7px;
+    margin: 0;
+    margin-top: 10px;
+    border: 1px solid gray;
+}
+

@@ -1,0 +1,254 @@
+body{
+  background-image: url('image 16.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;        
+  background-position: center;   
+  background-attachment: fixed;  
+  height: 270vh;               
+  margin: 0;
+}
+.list ul{
+    list-style-type: none;
+}
+.list a{
+    color: rgb(134, 9, 86);
+    text-decoration: none;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+.list li{
+    display: inline;
+    padding: 15px;
+    margin-left: 130px;
+}
+.list h1, h3{
+    text-align: center;
+    color: rgb(141, 6, 6);
+    margin-top: 10px;
+}
+.text1{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  margin-left: 100px;
+  padding: 5px;
+  gap: 0;
+}
+.text-box1 h2{
+      color: #ff69b4; 
+  margin-bottom: 10px;
+  text-align: center;
+}
+.text-box1 p {
+  font-size: 1.1em;
+  color: #333;
+  text-align: center;
+}
+.text-box1 {
+  background-color: rgb(62, 164, 196);
+  width: 40px;
+  flex: 1;
+  padding: 20px;
+}
+.image1{
+  flex: 1;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  background-color: rgb(8, 84, 107);
+  width: 40px;
+}
+.image1 img {
+  width: 350px;
+  height: 220px;
+  margin-left: 26px;
+}
+.text2{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  margin-left: 100px;
+  padding: 5px;
+  gap: 0;
+}
+.text-box2 h2{
+      color: #ff69b4; 
+  margin-bottom: 10px;
+  text-align: center;
+}
+.text-box2 p {
+  font-size: 1.1em;
+  color: #333;
+  text-align: center;
+}
+.text-box2 {
+  background-color: rgb(62, 164, 196);
+  width: 40px;
+  flex: 1;
+  padding: 20px;
+}
+.image2{
+  flex: 1;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  background-color: rgb(8, 84, 107);
+  width: 40px;
+}
+.image2 img {
+  width: 350px;
+  height: 220px;
+  margin-left: 26px;
+}
+.text3{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  margin-left: 100px;
+  padding: 5px;
+  gap: 0;
+}
+.text-box3 h2{
+      color: #ff69b4; 
+  margin-bottom: 10px;
+  text-align: center;
+}
+.text-box3 p {
+  font-size: 1.1em;
+  color: #333;
+  text-align: center;
+}
+.text-box3 {
+  background-color: rgb(62, 164, 196);
+  width: 40px;
+  flex: 1;
+  padding: 20px;
+}
+.image3{
+  flex: 1;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  background-color: rgb(8, 84, 107);
+  width: 40px;
+}
+.image3 img {
+  width: 350px;
+  height: 220px;
+  margin-left: 26px;
+}
+.text4{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  margin-left: 100px;
+  padding: 5px;
+  gap: 0;
+}
+.text-box4 h2{
+      color: #ff69b4; 
+  margin-bottom: 10px;
+  text-align: center;
+}
+.text-box4 p {
+  font-size: 1.1em;
+  color: #333;
+  text-align: center;
+}
+.text-box4 {
+  background-color: rgb(62, 164, 196);
+  width: 40px;
+  flex: 1;
+  padding: 20px;
+}
+.image4{
+  flex: 1;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  background-color: rgb(8, 84, 107);
+  width: 30px;
+}
+.image4 img {
+  width: 350px;
+  height: 200px;
+  margin-left: 26px;
+}
+.foot1{
+    background-color: skyblue; 
+    color: white; 
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    margin-top: 0;
+}
+.foot1 img {
+  width: 80px;         
+  height: 80px;         
+  object-fit: contain;   
+  margin-left: 20px;           
+  display: inline-block; 
+  vertical-align: middle;
+   margin-top: 0;
+}
+#footer {
+  background-color: rgb(12, 133, 170);
+  color: white;
+  padding:20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  margin-top: 60px;
+}
+#footer a {
+  color: white;
+  text-decoration: underline;
+  font-weight: bold;
+}
+#footer a:hover {
+  color: limegreen;
+}
+.footer_text h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+.footer_text p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+#aboutme {
+  background-color: #195f9c; /* Soft blue for a welcoming vibe */
+  border-radius: 20px;
+  padding: 30px;
+  margin: 40px auto;
+  max-width: 800px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+}
+#aboutme h2 {
+  text-align: center;
+  color: #ff1493;
+  letter-spacing: 1px;
+}
+#aboutme h3{
+    text-align: center;
+    color: white;
+}
+#aboutme p {
+  line-height: 1.8;
+  text-align: center;
+  margin-top: 0;
+  padding-left: 10px;
+}
+#aboutme p::before {
+  content: "🛋️ ";
+  font-size: 1.2em;
+}

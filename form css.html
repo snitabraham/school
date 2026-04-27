@@ -1,0 +1,59 @@
+<html>
+    <head>
+        <style>
+            form{
+                background-color: aqua;
+                background-image: url(image\ 4.png);
+                background-repeat: no-repeat;
+                background-size: 100%;
+                background-position: center;
+                margin: 40px;
+                border: 3px solid black;
+                border-radius: 2px;
+                padding: 20px;
+            }
+            input[type=text]:hover,input[type=tel]:hover,input[type=email]:hover,input[type=password]:hover{
+                background-color: aqua;
+            }
+            body{
+                background-image:linear-gradient(red,orange,green,purple);
+                background-size: 100%;
+            }
+            input[type=text],input[type=tel],input[type=email],input[type=password]{
+                border-top-style: none;
+                border-left-style: none;
+                border-right-style: none;
+                border-bottom-style: solid;
+                border-bottom-color: green;
+                background-color: orange;
+                color: blue;
+            }
+            input[type=submit],input[type=reset]{
+                 background-color: blue;
+                 color: white;
+                 cursor: pointer;
+            }
+            H2{
+                color: purple;
+                text-align: center;
+                font-size: 100%;
+            }
+        </style>
+    </head>
+    <body>
+        <form>
+            <h2>STUDENT REGISTRATION FORM</h2>
+            first name<input type="text"><br><br>
+            last name<input type="text"><br><br>
+            phone number<input type="tel"><br><br>
+            email<input type="email"><br><br>
+            password<input type="password"><br><br>
+            Gender<br>
+            male<input type="radio">
+            female<input type="radio"> 
+            other<input type="radio"><br><br>
+            <input type="reset" value="cancel">
+            <input type="submit">
+        </form>
+    </body>
+</html>

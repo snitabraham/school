@@ -1,0 +1,59 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url(pexels-fauxels-3184360.jpg);
+    background-color: rgb(42, 165, 165);
+}
+.div2 ul{
+    list-style-type: none;
+    
+}
+.div2 li{
+    display: inline;
+    float: left;
+    padding: 30px;
+}
+li:hover{
+    background-color: hotpink;
+    border-radius: 7px;
+}
+.div2 a{
+    text-decoration: none;
+      color: white;
+}
+.div3 p{
+    color: white;
+}
+.div3 h1{
+    left: 0;
+}
+.form1{
+    background-color: rgb(24, 109, 62);
+    border-radius: 9px;
+    padding: 30px;
+    padding-left: 30px;
+    padding-top: 5px;
+    margin-left: 900px;
+    height: 45%;
+    width: 16%;
+    right: 0;
+}
+.form2 input[type=email],input[type=password]{
+    border: none;
+    border-bottom: 2px solid orangered;
+    outline: none;
+    background-color:rgb(24, 109, 62);   
+}
+.form2 ::placeholder{
+    color: white;
+}
+.form2 input[type=submit]{
+    background-color: orangered;
+    height: 20px;
+    width: 50%;
+    border-radius: 9px;
+    margin-left: 50px;
+}
+.form2 a{
+    color: orangered;
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>School Timetable</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 40px;
+      background-color: #f4f4f9;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    table {
+      width: 90%;
+      margin: 0 auto;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #3f51b5;
+      color: white;
+    }
+
+    .break {
+      background-color: #ffc107;
+      font-weight: bold;
+    }
+
+    .subject {
+      background-color: #e1f5fe;
+    }
+
+    .free {
+      background-color: #f8bbd0;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Class Timetable</h1>
+
+  <table>
+    <tr>
+      <th>Time</th>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+      <th>Friday</th>
+    </tr>
+    <tr>
+      <td>8:00 - 9:00</td>
+      <td class="subject">Science</td>
+      <td class="subject">Math</td>
+      <td class="subject">English</td>
+      <td class="subject">Geography</td>
+      <td class="subject">Math</td>
+    </tr>
+    <tr>
+      <td>9:00 - 10:00</td>
+      <td class="subject">English</td>
+      <td class="free">Free</td>
+      <td class="subject">Math</td>
+      <td class="subject">Art</td>
+      <td class="subject">History</td>
+    </tr>
+    <tr>
+      <td>10:00 - 10:30</td>
+      <td colspan="6" class="break">Morning Break</td>
+    </tr>
+    <tr>
+      <td>10:30 - 11:30</td>
+      <td class="subject">PE</td>
+      <td class="subject">History</td>
+      <td class="subject">Science</td>
+      <td class="subject">Math</td>
+      <td class="subject">English</td>
+    </tr>
+    <tr>
+      <td>11:30 - 12:30</td>
+      <td class="subject">Art</td>
+      <td class="subject">Science</td>
+      <td class="free">Free</td>
+      <td class="subject">English</td>
+      <td class="subject">PE</td>
+    </tr>
+    <tr>
+      <td>12:30 - 1:30</td>
+      <td colspan="6" class="break">Lunch Break</td>
+    </tr>
+    <tr>
+      <td>1:30 - 2:30</td>
+      <td class="free">Free</td>
+      <td class="subject">Music</td>
+      <td class="subject">Geography</td>
+      <td class="subject">Science</td>
+      <td class="subject">Math</td>
+    </tr>
+    <tr>
+      <td>2:30 - 3:30</td>
+      <td class="subject">History</td>
+      <td class="subject">English</td>
+      <td class="free">Free</td>
+      <td class="subject">Music</td>
+      <td class="subject">Art</td>
+    </tr>
+  </table>
+
+</body>
+</html>

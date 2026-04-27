@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <style>
+            p{
+                animation: ikram 5s 3 reverse;
+                width: 150px;
+                background-color: pink;
+                margin: 200px;
+            }
+            @keyframes ikram{
+                0%{
+                    transform: rotate(45deg);
+                }
+                25%{
+                    transform: translate(400px,200px) ;
+                }
+                50%{
+                    transform: scale(5,7);
+                }
+                75%{
+                    transform: rotate(180deg);
+                }
+                100%{
+                    transform: skew(6,8);
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <p id="par1">It's Ramadan</p>
+    </body>
+</html>

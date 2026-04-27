@@ -1,0 +1,85 @@
+<html>
+    <head>
+        <style>
+            th{
+                background-color: green;
+                color: white;
+            }
+            table{
+                border: 3px solid rgb(194, 231, 244);
+                border-collapse: collapse ;
+                width: 90%;
+                height: 70%;
+                margin: 25px;
+            }
+            h1{
+                text-align: center;
+            }
+            #td1,#td2,#td3,#td4{
+                text-align: center;
+            }
+            #field{
+              border: 2px solid red;
+              width: 80%;
+            }
+        </style>
+    </head>
+    <body> 
+        <fieldset id="field">
+        <table border="1">
+            <h1>Government schook weekly timetable</h1>
+            <tr>
+                <th>Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+            <tr>
+                <td>8.00 - 9.00</td>
+                <td rowspan="2" bgcolor="yellow" id="td1">Math<br>Teacher: Mr.A<br>Room: 101</td>
+                <td>English<br>Teacher: Ms.B<br>Room:102</td>
+                <td>Physics<br>Teacher:Ms C<br>Room:103</td>
+                <td>Biology<br>Teacher:Ms.D<br>Room:104</td>
+                <td>Geography<br>Teacher:Mr.E<br>Room:105</td>
+            </tr>
+            <tr>
+                <td>9.00 - 10.00</td>
+                <td>Chemistry<br>Teacher:Ms F<br>Room:106</td></td>
+                <td>Math<br>Teacher: Mr.A<br>Room: 101</td>
+                <td rowspan="2" bgcolor="yellow" id="td2">Lunch Break<br>12:00-1:00</td>
+                <td>History<br>Teacher:Ms G<br>Room:107</td>
+            </tr>
+            <tr>
+                <td>10.00-11:00</td>
+                <td>Computer Science<br>Teacher: Mr.H<br>Room: 108</td>
+                <td>Physical Education<br>Teacher: Ms. I<br>Room: Gym</td>
+                <td>Art<br>Teacher: Ms. J<br>Room: 109</td>
+                <td>Music<br>Teacher: Mr.K<br>Room: 110</td>
+            </tr>
+            <tr>
+                <td>11:00-12.00</td>
+                <td>Literature<br>Teacher: Ms.l<br>Room:111</td>
+                <td>History<br>Teacher:Ms G<br>Room:107</td>
+                <td>Physical Education<br>Teacher: Ms. I<br>Room: Gym</td>
+                <td>English<br>Teacher: Ms.B<br>Room:102</td>
+            </tr>
+            <tr>
+                <td>12:00-1:00</td>
+                <td>Math<br>Teacher: Mr.A<br>Room: 101</td>
+                <td colspan="2" bgcolor="orange" id="td3">Biology<br>Teacher:Ms.D<br>Room:104</td>
+                <td rowspan="2" bgcolor="yellow" id="td4">Art<br>Teacher: Ms. J<br>Room: 109</td>
+                <td>Geography<br>Teacher:Mr.E<br>Room:105</td>
+            </tr>
+            <tr>
+                <td>1:00-2:00</td>
+                <td>philosophy<br>Teacher: Ms. M<br>Room:112</td>
+                <td>Literature<br>Teacher: Ms.l<br>Room:111</td>
+                <td>Chemistry<br>Teacher:Ms F<br>Room:106</td></td>
+                <td>Physical Education<br>Teacher: Ms. I<br>Room: Gym</td>
+            </tr>
+        </table>
+        </fieldset>
+    </body>
+</html>

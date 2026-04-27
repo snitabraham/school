@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wanderlust Travel</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background-color: #f0f8ff;
+      color: #333;
+    }
+
+    /* Hero Section */
+    header {
+      background: url("download.jpeg") 
+                  no-repeat center/cover;
+      height: 60vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    header p {
+      font-size: 1.3rem;
+      margin-top: 10px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+    }
+
+    /* Navigation */
+    nav {
+      background: #004080;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    /* Section */
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #004080;
+    }
+
+    .destinations {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .destination-item {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .destination-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .destination-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .destination-info {
+      padding: 15px;
+    }
+
+    .destination-info h3 {
+      margin-bottom: 10px;
+      color: #0099cc;
+    }
+
+    .destination-info p {
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #333;
+    }
+
+    /* Footer */
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header>
+    <div>
+      <h1>Wanderlust Travel</h1>
+      <p>Explore the world, one destination at a time</p>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#beaches">Beaches</a>
+    <a href="#mountains">Mountains</a>
+    <a href="#cities">Cities</a>
+    <a href="#adventures">Adventures</a>
+  </nav>
+
+  <!-- Beaches -->
+  <section id="beaches">
+    <h2>Beaches</h2>
+    <div class="destinations">
+      <div class="destination-item">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Maldives">
+        <div class="destination-info">
+          <h3>Maldives</h3>
+          <p>White sandy beaches with crystal clear waters.</p>
+          <p class="price">From $2500</p>
+        </div>
+      </div>  
+      <div class="destination-item">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Bali">
+        <div class="destination-info">
+          <h3>Bali</h3>
+          <p>Tropical paradise with vibrant culture.</p>
+          <p class="price">From $1800</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mountains -->
+  <section id="mountains">
+    <h2>Mountains</h2>
+    <div class="destinations">
+      <div class="destination-item">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Swiss Alps">
+        <div class="destination-info">
+          <h3>Swiss Alps</h3>
+          <p>Snow-capped mountains and scenic hikes.</p>
+          <p class="price">From $2000</p>
+        </div>
+      </div>
+      <div class="destination-item">
+        <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2" alt="Rocky Mountains">
+        <div class="destination-info">
+          <h3>Rocky Mountains</h3>
+          <p>Majestic peaks and breathtaking landscapes.</p>
+          <p class="price">From $1500</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cities -->
+  <section id="cities">
+    <h2>Cities</h2>
+    <div class="destinations">
+      <div class="destination-item">
+        <img src="https://images.unsplash.com/photo-1508051123996-69f8caf4891f" alt="Paris">
+        <div class="destination-info">
+          <h3>Paris</h3>
+          <p>The city of love, art, and fashion.</p>
+          <p class="price">From $1200</p>
+        </div>
+      </div>
+      <div class="destination-item">
+        <img src="https://images.unsplash.com/photo-1549924231-f129b911e442" alt="Tokyo">
+        <div class="destination-info">
+          <h3>Tokyo</h3>
+          <p>Modern city with rich traditions.</p>
+          <p class="price">From $1500</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Adventures -->
+  <section id="adventures">
+    <h2>Adventures</h2>
+    <div class="destinations">
+      <div class="destination-item">
+        <img src="https://images.unsplash.com/photo-1516542076529-1ea3854896b9" alt="Safari">
+        <div class="destination-info">
+          <h3>African Safari</h3>
+          <p>Experience wildlife in natural habitats.</p>
+          <p class="price">From $2200</p>
+        </div>
+      </div>
+      <div class="destination-item">
+        <img src="https://images.unsplash.com/photo-1508610048659-a06e9c6cc3c6" alt="Skydiving">
+        <div class="destination-info">
+          <h3>Skydiving</h3>
+          <p>Feel the thrill and adrenaline rush.</p>
+          <p class="price">From $800</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Wanderlust Travel Agency | Designed with ❤️</p>
+  </footer>
+
+</body>
+</html>

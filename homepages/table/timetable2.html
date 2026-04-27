@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Complex Timetable (colspan & rowspan)</title>
+  <style>
+    table {
+      width: 90%;
+      border-collapse: collapse;
+      margin: 20px auto;
+      font-family: Arial, sans-serif;
+    }
+
+    caption {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    th, td {
+      border: 1px solid #555;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #3366cc;
+      color: white;
+    }
+
+    .time {
+      background-color: #f0f0f0;
+    }
+
+    .break {
+      background-color: #ffecb3;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <caption>Weekly Timetable - Advanced Use of Colspan & Rowspan</caption>
+
+    <!-- Header Row -->
+    <tr>
+      <th>Time</th>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+      <th>Friday</th>
+    </tr>
+
+    <!-- Row 1 -->
+    <tr>
+      <td class="time">8:00 - 9:00</td>
+      <td rowspan="2">Math</td>
+      <td>Science</td>
+      <td rowspan="2">English</td>
+      <td>Geography</td>
+      <td>History</td>
+    </tr>
+
+    <!-- Row 2 -->
+    <tr>
+      <td class="time">9:00 - 10:00</td>
+      <td rowspan="2">Math</td>
+      <td rowspan="2">Science</td>
+      <td>English</td>
+    </tr>
+
+    <!-- Row 3 -->
+    <tr>
+      <td class="time">10:00 - 11:00</td>
+      <td>Art</td>
+      <td>Free</td>
+    </tr>
+
+    <!-- Break -->
+    <tr>
+      <td class="time">11:00 - 11:30</td>
+      <td class="break" colspan="5">Short Break</td>
+    </tr>
+
+    <!-- Row 4 -->
+    <tr>
+      <td class="time">11:30 - 12:30</td>
+      <td colspan="2">Computer Science</td>
+      <td rowspan="2">PE</td>
+      <td>Math</td>
+      <td>English</td>
+    </tr>
+
+    <!-- Row 5 -->
+    <tr>
+      <td class="time">12:30 - 1:30</td>
+      <td>History</td>
+      <td>Free</td>
+      <td rowspan="2" colspan="2">Project Work</td>
+    </tr>
+
+    <!-- Lunch Break -->
+    <tr>
+      <td class="time">1:30 - 2:00</td>
+      <td class="break" colspan="5">Lunch Break</td>
+    </tr>
+
+    <!-- Row 6 -->
+    <tr>
+      <td cl
